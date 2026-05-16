@@ -1,2 +1,2 @@
-# Automacao_AMD
+# Automacao_AMD.exe
 
